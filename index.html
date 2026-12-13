@@ -457,7 +457,8 @@
             <td>Prediction Type (<a class="tipsyLink" title="Information on the hourly/daily prediction functions." href="https://github.com/projecthorus/leaflet_predictor/wiki#using-the-hourlydaily-prediction-functionality" target="_blank">info</a>):</td>
             <td><select id="prediction_type">
                 <option value="single" selected="selected">Single</option>
-                <option value="1_hour">Hourly</option>
+                <!-- Hourly option disabled 2026-12-14 to reduce instances of rate limiting. -->
+                <!--<option value="1_hour">Hourly</option>-->
                 <option value="3_hour">3-Hourly</option>
                 <option value="6_hour">6-Hourly</option>
                 <option value="12_hour">12-Hourly</option>
